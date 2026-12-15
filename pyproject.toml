@@ -1,0 +1,4 @@
+[project]
+name = "rinab"
+version = "0.1.0"
+description = "Token size checks for JSON Web Tokens (python, single file, no dependencies)"
